@@ -1,0 +1,10 @@
+Cara Menjalankan Aplikasi
+Jalankan Python FastAPI AI Engine
+powershell
+cd ai-engine
+
+python main.py
+Jalankan Frontend Vue.js 3 (terminal terpisah)
+powershell
+cd frontend
+npm.cmd run dev

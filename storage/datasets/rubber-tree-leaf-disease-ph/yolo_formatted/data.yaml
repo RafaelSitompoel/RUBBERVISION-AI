@@ -1,0 +1,10 @@
+path: C:\Users\ACER NITRO\Documents\RUBBERVISION AI\storage\datasets\rubber-tree-leaf-disease-ph\yolo_formatted
+train: images/train
+val: images/val
+test: images/test
+nc: 4
+names:
+  0: ALGAL SPOT
+  1: LEAF SPOT
+  2: NO DISEASE
+  3: POWDERY MILDEW

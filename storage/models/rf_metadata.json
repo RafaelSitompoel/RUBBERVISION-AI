@@ -1,0 +1,200 @@
+{
+  "accuracy": 0.8613,
+  "precision": 0.8616,
+  "recall": 0.8613,
+  "f1_score": 0.8614,
+  "cv_folds": 5,
+  "cv_scores": [
+    0.75,
+    0.875,
+    0.8906,
+    0.7143,
+    0.9365
+  ],
+  "cv_mean": 0.8333,
+  "cv_std": 0.0858,
+  "n_estimators": 200,
+  "max_depth": 20,
+  "min_samples_split": 2,
+  "min_samples_leaf": 1,
+  "random_state": 42,
+  "train_samples": 318,
+  "eval_samples": 137,
+  "confusion_matrix": [
+    [
+      25,
+      0,
+      1,
+      2
+    ],
+    [
+      2,
+      55,
+      2,
+      3
+    ],
+    [
+      2,
+      2,
+      31,
+      0
+    ],
+    [
+      0,
+      4,
+      1,
+      7
+    ]
+  ],
+  "class_names": [
+    "ALGAL SPOT",
+    "LEAF SPOT",
+    "NO DISEASE",
+    "POWDERY MILDEW"
+  ],
+  "classification_report": {
+    "ALGAL SPOT": {
+      "precision": 0.8620689655172413,
+      "recall": 0.8928571428571429,
+      "f1-score": 0.8771929824561403,
+      "support": 28.0
+    },
+    "LEAF SPOT": {
+      "precision": 0.9016393442622951,
+      "recall": 0.8870967741935484,
+      "f1-score": 0.8943089430894309,
+      "support": 62.0
+    },
+    "NO DISEASE": {
+      "precision": 0.8857142857142857,
+      "recall": 0.8857142857142857,
+      "f1-score": 0.8857142857142857,
+      "support": 35.0
+    },
+    "POWDERY MILDEW": {
+      "precision": 0.5833333333333334,
+      "recall": 0.5833333333333334,
+      "f1-score": 0.5833333333333334,
+      "support": 12.0
+    },
+    "accuracy": 0.8613138686131386,
+    "macro avg": {
+      "precision": 0.8081889822067889,
+      "recall": 0.8122503840245776,
+      "f1-score": 0.8101373861482976,
+      "support": 137.0
+    },
+    "weighted avg": {
+      "precision": 0.8616027034944894,
+      "recall": 0.8613138686131386,
+      "f1-score": 0.8613763356227492,
+      "support": 137.0
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "lab_a_mean",
+      "importance": 0.043856
+    },
+    {
+      "feature": "excess_green_mean",
+      "importance": 0.041523
+    },
+    {
+      "feature": "hsv_h_bin_2",
+      "importance": 0.038613
+    },
+    {
+      "feature": "lesion_area_ratio",
+      "importance": 0.031117
+    },
+    {
+      "feature": "rgb_g_bin_1",
+      "importance": 0.029492
+    },
+    {
+      "feature": "lbp_bin_2",
+      "importance": 0.026268
+    },
+    {
+      "feature": "hsv_v_bin_1",
+      "importance": 0.024825
+    },
+    {
+      "feature": "hsv_v_bin_0",
+      "importance": 0.021282
+    },
+    {
+      "feature": "hsv_s_bin_2",
+      "importance": 0.021259
+    },
+    {
+      "feature": "hsv_h_bin_3",
+      "importance": 0.020993
+    },
+    {
+      "feature": "hsv_h_bin_4",
+      "importance": 0.020045
+    },
+    {
+      "feature": "rgb_g_bin_0",
+      "importance": 0.019892
+    },
+    {
+      "feature": "lab_a_std",
+      "importance": 0.019551
+    },
+    {
+      "feature": "hsv_h_bin_6",
+      "importance": 0.019387
+    },
+    {
+      "feature": "lab_b_mean",
+      "importance": 0.017949
+    },
+    {
+      "feature": "hsv_h_bin_1",
+      "importance": 0.017506
+    },
+    {
+      "feature": "hsv_h_bin_7",
+      "importance": 0.017119
+    },
+    {
+      "feature": "glcm_contrast",
+      "importance": 0.016365
+    },
+    {
+      "feature": "hsv_h_bin_5",
+      "importance": 0.015114
+    },
+    {
+      "feature": "hsv_v_bin_4",
+      "importance": 0.014066
+    },
+    {
+      "feature": "hsv_s_bin_5",
+      "importance": 0.014018
+    },
+    {
+      "feature": "rgb_r_bin_0",
+      "importance": 0.013804
+    },
+    {
+      "feature": "hsv_h_bin_14",
+      "importance": 0.013561
+    },
+    {
+      "feature": "lab_b_std",
+      "importance": 0.012865
+    },
+    {
+      "feature": "rgb_g_bin_4",
+      "importance": 0.012856
+    }
+  ],
+  "plots": {
+    "confusion_matrix": "/storage/plots/rf_confusion_matrix.png",
+    "feature_importance": "/storage/plots/rf_feature_importance.png"
+  }
+}

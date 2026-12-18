@@ -1,0 +1,115 @@
+============================================================
+PANDUAN MENJALANKAN APLIKASI RUBBERVISION AI
+============================================================
+
+Aplikasi ini terdiri dari 2 bagian yang harus dijalankan bersamaan
+di 2 jendela terminal (PowerShell) yang berbeda:
+1. Server AI / Backend (Python)
+2. Tampilan Web / Frontend (Vue.js)
+
+
+------------------------------------------------------------
+LANGKAH 1: JALANKAN SERVER AI (TERMINAL PERTAMA)
+------------------------------------------------------------
+1. Buka folder proyek "RUBBERVISION AI", lalu buka PowerShell
+   (atau klik kanan di ruang kosong dalam folder -> Open in Terminal).
+2. Ketik perintah berikut lalu tekan Enter:
+
+   cd ai-engine
+
+3. Lalu ketik perintah berikut dan tekan Enter:
+
+   python main.py
+
+4. Tunggu beberapa detik sampai muncul tulisan:
+   "Uvicorn running on http://127.0.0.1:8000"
+5. JANGAN tutup terminal pertama ini selama aplikasi digunakan.
+
+
+------------------------------------------------------------
+LANGKAH 2: JALANKAN TAMPILAN WEB (TERMINAL KEDUA)
+------------------------------------------------------------
+1. Buka jendela PowerShell / Terminal BARU (jangan pakai terminal
+   pertama yang sedang menjalankan Python).
+2. Pastikan lokasi terminal berada di folder utama "RUBBERVISION AI".
+3. Ketik perintah berikut lalu tekan Enter:
+
+   cd frontend
+
+4. Lalu ketik perintah berikut dan tekan Enter:
+
+   npm.cmd run dev
+
+5. Tunggu sampai muncul tulisan:
+   "Local: http://localhost:5173/"
+6. JANGAN tutup terminal kedua ini selama aplikasi digunakan.
+
+
+------------------------------------------------------------
+LANGKAH 3: BUKA APLIKASI DI BROWSER
+------------------------------------------------------------
+1. Buka browser (Chrome / Edge / Firefox).
+2. Masukkan alamat berikut di address bar:
+
+   http://localhost:5173
+
+3. Pastikan di bagian status aplikasi terlihat terhubung/online
+   (berarti backend Python pada Langkah 1 sudah aktif).
+
+
+------------------------------------------------------------
+CARA MEMATIKAN APLIKASI
+------------------------------------------------------------
+- Klik jendela terminal pertama, lalu tekan tombol: Ctrl + C
+- Klik jendela terminal kedua, lalu tekan tombol: Ctrl + C
+- Setelah berhenti, barulah jendela terminal boleh ditutup.
+
+
+------------------------------------------------------------
+CATATAN JIKA TERJADI KENDALA
+------------------------------------------------------------
+1. Tampilan web terbuka tapi muncul error / status offline:
+   -> Pastikan terminal pertama ("python main.py") masih berjalan
+      dan sudah muncul tulisan "Uvicorn running on http://127.0.0.1:8000".
+
+2. Muncul pesan "Error: address already in use" (port 8000 atau 5173
+   masih terpakai):
+   -> Berarti aplikasi sudah berjalan di terminal lain atau latar belakang.
+   -> Langsung buka http://localhost:5173 di browser, atau tutup
+      terminal yang masih aktif terlebih dahulu.
+
+3. Grafik "Disease Progression Unavailable" kosong saat buka hasil scan:
+   -> Itu normal jika scan belum dikaitkan dengan Project/Blok
+      perkebunan, atau jumlah scan dalam project tersebut masih
+      kurang dari 2 kali.
+   -> Buat Project di menu Project Management, lalu lakukan minimal
+      2 kali scan dengan memilih project yang sama.
+
+
+------------------------------------------------------------
+INFORMASI AKURASI MODEL AI SAAT INI
+------------------------------------------------------------
+Dataset: Rubber Tree Leaf Disease PH (455 gambar, 4 kelas)
+
+1. Random Forest Classifier (v1.1 - 80 Fitur CV)
+   - Akurasi Evaluasi (Accuracy) : 86,13% (137 sampel evaluasi)
+   - Precision (weighted)        : 86,16%
+   - Recall (weighted)           : 86,13%
+   - F1-Score (weighted)         : 86,14%
+   - Rata-rata 5-Fold CV         : 83,33%
+   - F1-Score per kelas:
+     * LEAF SPOT      : 89,43%
+     * NO DISEASE     : 88,57%
+     * ALGAL SPOT     : 87,72%
+     * POWDERY MILDEW : 58,33%
+
+2. YOLOv8n Object Detection (v1.3 - 6 epoch CPU, imgsz 320)
+   - mAP@50                      : 35,73%
+   - mAP@50-95                   : 28,21%
+   - Precision                   : 29,42%
+   - Recall                      : 41,44%
+   - AP@50 per kelas:
+     * NO DISEASE     : 94,67%
+     * LEAF SPOT      : 21,47%
+     * POWDERY MILDEW : 14,39%
+     * ALGAL SPOT     : 12,37%

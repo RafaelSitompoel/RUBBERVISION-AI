@@ -1,0 +1,20 @@
+{
+  "name": "Rubber Tree Leaf Disease PH (Hevea brasiliensis)",
+  "source_url": "https://huggingface.co/datasets/dffesalbon/rubber-tree-leaf-disease-ph-labeled",
+  "license": "Public Research Dataset (DOI: 10.57967/hf/7976)",
+  "total_images": 455,
+  "total_classes": 4,
+  "train_count": 318,
+  "val_count": 68,
+  "test_count": 69,
+  "corrupted_count": 0,
+  "duplicate_count": 0,
+  "missing_labels_count": 0,
+  "yolo_yaml": "C:\\Users\\ACER NITRO\\Documents\\RUBBERVISION AI\\storage\\datasets\\rubber-tree-leaf-disease-ph\\yolo_formatted\\data.yaml",
+  "classes": {
+    "0": "ALGAL SPOT",
+    "1": "LEAF SPOT",
+    "2": "NO DISEASE",
+    "3": "POWDERY MILDEW"
+  }
+}

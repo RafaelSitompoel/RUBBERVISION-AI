@@ -1,0 +1,148 @@
+{
+  "precision": 0.2942,
+  "recall": 0.4144,
+  "mAP50": 0.3573,
+  "mAP50_95": 0.2821,
+  "epochs": 6,
+  "batch_size": 8,
+  "imgsz": 320,
+  "lr0": 0.01,
+  "optimizer": "auto",
+  "device": "cpu",
+  "eval_split": "test",
+  "history": [
+    {
+      "epoch": 2,
+      "train_box_loss": 2.25838,
+      "train_cls_loss": 3.86201,
+      "val_box_loss": 2.05709,
+      "val_cls_loss": 8.32607,
+      "precision": 0.36586,
+      "recall": 0.28168,
+      "mAP50": 0.17189,
+      "mAP50_95": 0.14935
+    },
+    {
+      "epoch": 3,
+      "train_box_loss": 2.00724,
+      "train_cls_loss": 2.75587,
+      "val_box_loss": 2.09698,
+      "val_cls_loss": 3.68674,
+      "precision": 0.20656,
+      "recall": 0.39677,
+      "mAP50": 0.22712,
+      "mAP50_95": 0.18739
+    },
+    {
+      "epoch": 4,
+      "train_box_loss": 1.92633,
+      "train_cls_loss": 2.51813,
+      "val_box_loss": 1.91661,
+      "val_cls_loss": 2.39946,
+      "precision": 0.23542,
+      "recall": 0.36852,
+      "mAP50": 0.28682,
+      "mAP50_95": 0.21893
+    },
+    {
+      "epoch": 5,
+      "train_box_loss": 1.83573,
+      "train_cls_loss": 2.32436,
+      "val_box_loss": 1.80445,
+      "val_cls_loss": 2.23471,
+      "precision": 0.50889,
+      "recall": 0.33561,
+      "mAP50": 0.30712,
+      "mAP50_95": 0.24772
+    },
+    {
+      "epoch": 6,
+      "train_box_loss": 1.80973,
+      "train_cls_loss": 2.1948,
+      "val_box_loss": 1.78346,
+      "val_cls_loss": 2.12549,
+      "precision": 0.40139,
+      "recall": 0.37758,
+      "mAP50": 0.3324,
+      "mAP50_95": 0.26404
+    },
+    {
+      "epoch": 7,
+      "train_box_loss": 1.7662,
+      "train_cls_loss": 2.13458,
+      "val_box_loss": 1.69413,
+      "val_cls_loss": 1.94839,
+      "precision": 0.46809,
+      "recall": 0.39658,
+      "mAP50": 0.3691,
+      "mAP50_95": 0.29451
+    }
+  ],
+  "per_class": {
+    "ALGAL SPOT": {
+      "ap50": 0.1237,
+      "ap": 0.0557
+    },
+    "LEAF SPOT": {
+      "ap50": 0.2147,
+      "ap": 0.095
+    },
+    "NO DISEASE": {
+      "ap50": 0.9467,
+      "ap": 0.9319
+    },
+    "POWDERY MILDEW": {
+      "ap50": 0.1439,
+      "ap": 0.046
+    }
+  },
+  "confusion_matrix": [
+    [
+      75.0,
+      13.0,
+      0.0,
+      5.0,
+      6712.0
+    ],
+    [
+      29.0,
+      175.0,
+      0.0,
+      13.0,
+      9478.0
+    ],
+    [
+      0.0,
+      1.0,
+      18.0,
+      0.0,
+      436.0
+    ],
+    [
+      1.0,
+      5.0,
+      0.0,
+      17.0,
+      2128.0
+    ],
+    [
+      7.0,
+      37.0,
+      0.0,
+      13.0,
+      0.0
+    ]
+  ],
+  "plots": {
+    "confusion_matrix.png": "/storage/plots/yolo_confusion_matrix.png",
+    "BoxPR_curve.png": "/storage/plots/yolo_BoxPR_curve.png",
+    "BoxF1_curve.png": "/storage/plots/yolo_BoxF1_curve.png",
+    "results.png": "/storage/plots/yolo_results.png"
+  },
+  "classes": {
+    "0": "ALGAL SPOT",
+    "1": "LEAF SPOT",
+    "2": "NO DISEASE",
+    "3": "POWDERY MILDEW"
+  }
+}
